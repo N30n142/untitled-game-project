@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://gln7gm7k6roe"]
+
+[ext_resource type="PackedScene" uid="uid://cw03puku75n1q" path="res://Scenes/Player_1.tscn" id="1_fukds"]
+[ext_resource type="PackedScene" uid="uid://c8k7a0twvphiy" path="res://lvl_1.tscn" id="2_fukds"]
+
+[node name="Sandbox" type="Node2D" unique_id=27460486]
+
+[node name="Player" parent="." unique_id=1154580228 instance=ExtResource("1_fukds")]
+position = Vector2(115, 441)
+
+[node name="lvl_1" parent="." unique_id=998305744 instance=ExtResource("2_fukds")]
